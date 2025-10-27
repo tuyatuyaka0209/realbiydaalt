@@ -1,0 +1,4 @@
+CS101/Programming fundamentals/3.0
+CS102/Data structures/3.0
+CS103/Database systems/3.0
+CS104/Computer networks/3.0

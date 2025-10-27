@@ -1,0 +1,4 @@
+SW/Software engineering
+IT/Information technology
+CS/Computer science
+SE/System engineering
